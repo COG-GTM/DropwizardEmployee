@@ -30,7 +30,7 @@ public class EmployeeResource {
         return employeeDAO.create(employee);
     }
 
-    // TODO: Add a view here!
+    // Mustache view endpoint, disabled until an EmployeeView class exists:
 //    @GET
 //    @Path("/view_mustache")
 //    @UnitOfWork
